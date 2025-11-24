@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Grade Calculator</title>
+  <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+  <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+</head>
+<style>
+    body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif, sans-serif;
+        margin: 0;
+        text-align: left;
+        height: 100vh;
+        display: flex;
+        justify-content: center;  
+        align-items: center;      
+        background: #ffffff;       
+        gap: 40px;
+    }
+    .container {
+        color: #0b0b0b;
+        text-align: left;
+        font-size: 18px;
+        width: 85%;
+        max-width: 450px;
+        margin: 40px auto;
+        background:     #d7d6d6;
+        padding: 30px;
+        border-radius: 10px;
+        display: block;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+
+     input {
+        display: block;
+        text-align: left;
+        margin: 10px 0;
+        padding: 8px;
+        width: 100%;
+        max-width: 100%;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        text-align: left;
+    }
+
+    button {
+        padding: 10px 15px;
+        text-align: center;
+        margin-top: 10px;
+        background-color:#000000;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+</style>
+<body>
+<div class="container">
+    <h2>Student GWA</h2>
+  <label for="name">Last Name</label>
+  <input type="text" id="name" placeholder="Enter Last Name here" required>
+    <br>
+  <label for="name2">First Name</label>
+  <input type="text" id="name2" placeholder="Enter First Name here" required>
+
+<h2>Input your grades</h2>
+<div>
+  <label for="english">English</label>
+  <input type="number" id="english" placeholder="Enter grade here" required>
+  </div>
+    <br>
+<div>
+  <label for="math">Math</label>
+  <input type="number" id="math" placeholder="Enter grade here" required>
+  </div>
+    <br>
+<div>
+  <label for="ict">ICT</label>
+  <input type="number" id="ict" placeholder="Enter grade here" required>
+  </div>
+    <br>
+<div>
+  <label for="filipino">Filipino</label>
+  <input type="number" id="filipino" placeholder="Enter grade here" required>
+  </div>
+    <br>
+<div>
+  <label for="science">Science</label>
+  <input type="number" id="science" placeholder="Enter grade here" required>
+  </div>
+    <br>
+<div>
+  <label for="social-studies">Social Studies</label>
+  <input type="number" id="social-studies" placeholder="Enter grade here" required>
+  </div>
+    <br>
+<div>
+  <label for="pe">PE</label>
+  <input type="number" id="pe" placeholder="Enter grade here" required>
+  </div>
+  <br>
+
+
+
+  <button type="button" py-click="calc">Calculate GWA</button>
+  <button type="reset">Reset Form</button>
+
+  <div id="output"></div>
+  </div>
+
+  <py-script src="main.py"></py-script>
+</body>
+</html>
